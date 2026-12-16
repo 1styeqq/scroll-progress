@@ -1,0 +1,19 @@
+/* ince yatay ilerleme çubuğu: sabit, alt kenarda, tıklanmaz */
+.track {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: var(--scroll-progress-height, 6px);
+  z-index: var(--scroll-progress-z, 1200);
+  pointer-events: none;
+}
+
+.fill {
+  width: 100%;
+  height: 100%;
+  background-color: var(--scroll-progress-color, currentColor);
+  transform: scaleX(0);
+  transform-origin: left center;
+  will-change: transform;
+}
